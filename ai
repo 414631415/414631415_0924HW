@@ -1,0 +1,17 @@
+<!doctype html>
+
+
+<meta charset="utf-8"
+<title>w2+test</title>
+</head>
+
+<body></body>
+<hi> my first html web</hi>
+<hi2> 我是陳博澤</hi2>
+<p> 大家好我是1年級</p>
+<h3> 這是我常用的網站</h3>
+<ul>
+    <li><a href="https//www.tku.edu.tw"> </a></li>
+</ul>
+<h4> 插入圖片</h4>
+<img src="apple.jpg" alt="蘋果">
